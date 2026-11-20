@@ -1042,6 +1042,7 @@ https://wiki.archlinux.org/title/Kernel_module#Setting_module_options
 * ``#default.clock.allowed-rates = [ 44100 48000 96000 ]``
 
 **Install required dependencies for Easy Effects:**
+
 * ``sudo pacman -Syu easyeffects lsp-plugins calf zam-plugins-lv2``
 
 **Launch EasyEffects and apply presets either from this repository or download the one provided here LoudnessEqualizer.json:**
@@ -1194,6 +1195,27 @@ Google DNS
 * ``cat /sys/devices/virtual/dmi/id/board_{vendor,name,version}``
 * ``sudo lspci -v | less``
 
+**Show all installed packages and their installation times**
+
+* ``grep " install" /var/log/dpkg.log``
+
+**Check if systemd is running smoothly**
+
+* ``systemctl status``
+* ``systemctl --user status``
+
+**If message degraded instead of running appears, check which processes are degraded**
+
+* systemctl --failed
+* systemctl --user --failed
+
+**Run to fix**
+
+* systemctl reset-failed
+* systemct --user reset-failed
+
+**Show what processes crashed**
+* coredumpctl
   
 **How to check mesa vulkan driver versions:**
 
@@ -1400,7 +1422,9 @@ hosts cache:
 * ``sudo nmap -sV -p- 192.168.1.20``
 * ``sudo nmap -oN scan.txt 127.0.0.1``
 * ``sudo nmap archlinux.org -O -A``
+
 **sample**
+
 * ``sudo nmap -oN scan.txt -T4 -p 200-1024 google.com -O --max-os-tries 3 -A ``
 
 
