@@ -38,6 +38,14 @@
 
 * ``sudo blkdiscard /dev/nvme0n1``
 
+**Checking SSD/NVME SSD/HDD Health after install,needs smartmontools installed for minimum installs:**
+* ``sudo pacman -S smartmontools``
+**Detailed stats** 
+* ``sudo smartctl -a /dev/sda``
+* ``sudo smartctl -a /dev/nvme0n1``
+* ``sudo smartctl -H /dev/nvme0n1``
+* ``sudo smartctl -H /dev/sda`
+
 **Automaded installation, just run archinstall script and follow instructions:**
 
 * ``sudo archinstall``
