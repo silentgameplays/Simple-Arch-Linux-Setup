@@ -1431,9 +1431,10 @@ hosts cache:
 * ``sudo nmap -oN scan.txt 127.0.0.1``
 * ``sudo nmap archlinux.org -O -A``
 
-**sample**
-
-* ``sudo nmap -oN scan.txt -T4 -p 200-1024 google.com -O --max-os-tries 3 -A ``
+**samples**
+* ``sudo nmap -oN scan.txt -T4 -p 200-1024 google.com -O --max-os-tries 3 -A``
+* ``sudo nmap -sn 196.168.1.1/24 -oN livehosts.txt``
+* ``sudo nmap -iL livehosts.txt -O -oN osdetection.txt``
 
 
 **Scan Timings**
